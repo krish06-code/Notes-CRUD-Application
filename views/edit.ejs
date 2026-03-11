@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="main bg-zinc-900 min-h-screen w-full  p-10 text-white">
+        <a class="inline-block mb-10 text-blue-500" href="/">Go back to home</a>
+        <form action="/edit" method="post">
+                <input class="px-5 py-2 outline-none w-1/4 rounded-md bg-zinc-800" type="text" placeholder="Previous Name" name="previous" value="<%=filename%>">
+                <!-- disabled="true" is used when we donot want to change something here i donot want to edit the name of the file -->
+                <br>
+                <input class="px-5 py-2 outline-none w-1/4 rounded-md bg-zinc-800 mt-3" type="text" placeholder="New Name" name="new">
+               <br>
+                <input class="mt-2 bg-yellow-600 px-5 py-2 rounded-md " type="submit" value="Update Name">
+            </form>
+    </div>
+</body>
+</html>
